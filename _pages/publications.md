@@ -5,6 +5,12 @@ permalink: /publications/
 author_profile: true
 ---
 
+Jeddi, Y., Segovia-Martin, J., & Servan-Schreiber, E. (2026). Crowdsourced versus large language models forecasting: evidence for the accuracy–correlation effect. Philosophical Transactions of the Royal Society B: Biological Sciences, 381(1948). <a href= "https://doi.org/10.1098/rstb.2024.0456">https://doi.org/10.1098/rstb.2024.0456</a>
+
+Seabright, E., Alami, S., Borgerhoff Mulder, M., O'Madagain, C., Segovia-Martin, J., Smaldino, P., ... & Whiten, A. (2026). The evolutionary past and future of collective intelligence: introduction to the theme issue. Philosophical Transactions of the Royal Society B: Biological Sciences, 381(1948). <a href= "https://doi.org/10.1098/rstb.2024.0439">https://doi.org/10.1098/rstb.2024.0439</a>
+
+Segovia-Martin, J. (2026). Topological traps in evolutionary games. arXiv preprint arXiv:2601.17821. <a href= "https://arxiv.org/abs/2601.17821">https://arxiv.org/abs/2601.17821</a>
+
 Tamariz M, Walker B, Bennett M, Segovia-Martín J, Fay N (2026) Cultural transmission of attitudes and behaviours from parents, peers and grandparents. PLoS One 21(1): e0341433. <a href= "https://doi.org/10.1371/journal.pone.0341433">https://doi.org/10.1371/journal.pone.0341433</a>
 
 Kerssies N, Segovia-Martin J, Winters J (2025) Connect-while-in-range: Modelling the impact of spatial constraints on dynamic network structures. PLOS Complex Syst 2(7): e0000051. <a href= "https://doi.org/10.1371/journal.pcsy.0000051">https://doi.org/10.1371/journal.pcsy.0000051</a>
@@ -41,6 +47,8 @@ Segovia Martín, J. (2018). Percepción del lenguaje político en Twitter. Revis
 
 Conferences
 ======
+
+Segovia-Martin, J. (2026). Topological Traps in Evolutionary Games. <i>Cultural Evolution Society Conference</i>. 11-13 May 2026. Rabat. <a href= "https://airess.fgses-um6p.ma/ces2026">https://airess.fgses-um6p.ma/ces2026</a>
 
 Segovia-Martin, J (2024). Exploring solutions to the tragedy of the commons: efficiency traps and emissions cuts. <i>Collective Intelligence: forms, functions and evolution across species, societies, and industries.</i> 15 - 16 May 2024. Rabat. <a href= "https://sci.um6p.ma/wp-content/uploads/2024/05/CI_conference_2024_may.pdf">Program</a>
 
