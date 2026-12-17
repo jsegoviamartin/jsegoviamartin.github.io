@@ -80,9 +80,12 @@ analytics:
 
 # Site Author
 author:
-  name             : "JSMartin"
+  name             : "Jose Segovia Martin"
   avatar           : "profile.png"
-  bio              : "PhD, Cognitive Science | Modelling.<br>MSc, Mathematics & Computational Engineering.<br>MSc, Science of Language.<br>BSc, Biology."
+  bio              : >-
+    PhD, Cognitive Science (modelling social behaviour)<br>
+    MSc, Mathematics &amp; Computational Engineering<br>
+    BSc, Biology (ecology)
 
   #location         : "Edinburgh, Paris, Madrid, Rabat"
 

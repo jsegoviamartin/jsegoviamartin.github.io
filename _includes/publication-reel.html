@@ -1,0 +1,31 @@
+<section class="research-home__section publication-reel" aria-labelledby="featured-publications-heading" data-publication-reel>
+  <div class="publication-reel__header">
+    <h2 id="featured-publications-heading">Selected Publications</h2>
+
+    <div class="publication-reel__controls" data-publication-controls hidden>
+      <span class="publication-reel__position" data-publication-position aria-hidden="true"></span>
+      <button type="button" aria-label="Previous publication" aria-controls="featured-publications" data-publication-previous>←</button>
+      <button type="button" aria-label="Next publication" aria-controls="featured-publications" data-publication-next>→</button>
+      <button type="button" aria-controls="featured-publications" data-publication-toggle>Pause</button>
+    </div>
+  </div>
+
+  <div class="publication-reel__slides" id="featured-publications">
+    {% for paper in site.data.featured_publications %}
+      <figure class="publication-reel__slide" data-publication-slide>
+        <a class="publication-reel__paper" href="{{ paper.url | escape }}" aria-label="{{ paper.title | escape }}">
+          <img src="{{ paper.thumbnail | prepend: '/images/publications/' | relative_url }}" alt="" width="1440" height="330" decoding="async">
+          {% if paper.publisher_logo %}
+            <span class="publication-reel__publisher-logo">
+              <img src="{{ paper.publisher_logo | prepend: '/images/publications/' | relative_url }}" alt="" width="698" height="400" decoding="async">
+            </span>
+          {% endif %}
+          <span class="publication-reel__open" aria-hidden="true">↗</span>
+        </a>
+        <figcaption>{{ paper.journal | escape }} <span aria-hidden="true">·</span> <time datetime="{{ paper.year }}">{{ paper.year }}</time></figcaption>
+      </figure>
+    {% endfor %}
+  </div>
+
+  <span class="screen-reader-text" role="status" data-publication-announcement></span>
+</section>

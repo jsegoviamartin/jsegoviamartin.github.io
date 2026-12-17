@@ -1,0 +1,84 @@
+- title: "Efficiency traps beyond the Climate Crisis: Exploration-exploitation tradeoffs and rebound effects"
+  journal: Philosophical Transactions of the Royal Society B
+  year: 2023
+  url: https://doi.org/10.1098/rstb.2022.0405
+  thumbnail: efficiency-traps.webp
+
+- title: Maintenance of prior behaviour can enhance cultural selection
+  journal: Scientific Reports
+  year: 2021
+  url: https://doi.org/10.1038/s41598-021-99340-7
+  thumbnail: prior-behaviour.webp
+  publisher_logo: nature-scientific-reports.png
+
+- title: "Crowdsourced versus large language models forecasting: evidence for the accuracy–correlation effect"
+  journal: Philosophical Transactions of the Royal Society B
+  year: 2026
+  url: https://doi.org/10.1098/rstb.2024.0456
+  thumbnail: forecasting-accuracy.webp
+
+- title: "The evolutionary past and future of collective intelligence: introduction to the theme issue"
+  journal: Philosophical Transactions of the Royal Society B
+  year: 2026
+  url: https://doi.org/10.1098/rstb.2024.0439
+  thumbnail: collective-intelligence.webp
+
+- title: Cultural transmission of attitudes and behaviours from parents, peers and grandparents
+  journal: PLOS ONE
+  year: 2026
+  url: https://doi.org/10.1371/journal.pone.0341433
+  thumbnail: cultural-transmission.webp
+
+- title: Topological traps in evolutionary games
+  journal: arXiv preprint
+  year: 2026
+  url: https://arxiv.org/abs/2601.17821
+  thumbnail: topological-traps.webp
+
+- title: "Connect-while-in-range: Modelling the impact of spatial constraints on dynamic network structures"
+  journal: PLOS Complex Systems
+  year: 2025
+  url: https://doi.org/10.1371/journal.pcsy.0000051
+  thumbnail: spatial-networks.webp
+
+- title: Cross-border political competition
+  journal: PLOS ONE
+  year: 2024
+  url: https://doi.org/10.1371/journal.pone.0297731
+  thumbnail: political-competition.webp
+
+- title: "Cultural evolution: A review of theoretical challenges"
+  journal: Evolutionary Human Sciences
+  year: 2024
+  url: https://doi.org/10.1017/ehs.2024.2
+  thumbnail: cultural-evolution-review.webp
+
+- title: "Synchronising institutions and value systems: A model of opinion dynamics mediated by proportional representation"
+  journal: PLOS ONE
+  year: 2021
+  url: https://doi.org/10.1371/journal.pone.0257525
+  thumbnail: institutions-opinion.webp
+
+- title: "Eco-evo-devo and iterated learning: towards an integrated approach in the light of niche construction"
+  journal: Biology & Philosophy
+  year: 2020
+  url: https://doi.org/10.1007/s10539-020-09761-3
+  thumbnail: eco-evo-devo.webp
+
+- title: Network connectivity dynamics, cognitive biases and the evolution of cultural diversity in round-robin interactive micro-societies
+  journal: Cognitive Science
+  year: 2020
+  url: https://doi.org/10.1111/cogs.12852
+  thumbnail: cultural-diversity.webp
+
+- title: "CHIELD: the causal hypotheses in evolutionary linguistics database"
+  journal: Journal of Language Evolution
+  year: 2020
+  url: https://doi.org/10.1093/jole/lzaa001
+  thumbnail: chield.webp
+
+- title: "Percepción del lenguaje político en Twitter: Identificación cuantitativa de factores influyentes en el destaque y recuerdo (MLP) de mensajes escritos"
+  journal: Revista Española de Lingüística Aplicada
+  year: 2018
+  url: https://doi.org/10.1075/resla.15060.seg
+  thumbnail: political-language-twitter.webp

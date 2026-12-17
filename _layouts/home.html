@@ -1,0 +1,35 @@
+---
+layout: default
+---
+
+<main id="main" class="research-home">
+  <section class="research-hero" aria-labelledby="research-opening">
+    <h1 id="research-opening">{{ page.title | escape }}</h1>
+    {{ page.intro | markdownify }}
+    <p class="research-hero__topics">{{ page.topics | escape }}</p>
+    <div class="research-hero__actions">
+      <a href="{{ '/publications/' | relative_url }}">View publications <span aria-hidden="true">↗</span></a>
+      <a href="{{ '/cv/' | relative_url }}">Read my CV</a>
+      <a href="{{ '/lab/' | relative_url }}">Social Interaction Lab</a>
+    </div>
+  </section>
+
+  <aside class="sidebar research-profile" aria-label="Academic profile">
+    {% include author-profile.html %}
+  </aside>
+
+  <div class="research-home__details">
+    <section class="research-home__section" aria-labelledby="academic-appointments">
+      <h2 id="academic-appointments">Academic appointments</h2>
+      {{ page.appointments | markdownify }}
+    </section>
+
+    <section class="research-home__section" aria-labelledby="research-publications">
+      <h2 id="research-publications">Publications and collaborations</h2>
+      {{ page.publications | markdownify }}
+    </section>
+  </div>
+
+  {% include publication-reel.html %}
+</main>
+<script src="{{ '/assets/js/publication-reel.js' | relative_url }}" defer></script>
