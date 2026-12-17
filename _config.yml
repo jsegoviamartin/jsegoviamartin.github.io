@@ -83,9 +83,9 @@ author:
   name             : "Jose Segovia Martin"
   avatar           : "profile.png"
   bio              : >-
-    PhD, Cognitive Science (modelling social behaviour)<br>
-    MSc, Mathematics &amp; Computational Engineering<br>
-    BSc, Biology (ecology)
+    <span class="author__degree">PhD · Cognitive Science – modelling social behaviour</span>
+    <span class="author__degree">MSc · Mathematics &amp; Computational Engineering</span>
+    <span class="author__degree">BSc · Biology – ecology</span>
 
   #location         : "Edinburgh, Paris, Madrid, Rabat"
 

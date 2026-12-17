@@ -251,6 +251,19 @@
   line-height: 1.65;
 }
 
+.research-home .research-profile .author__bio {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.research-profile .author__degree {
+  display: block;
+}
+
+.research-home .research-profile .author__degree + .author__degree {
+  margin-top: 0.4rem;
+}
+
 .research-profile .author__urls-wrapper {
   display: block;
   margin: 0 1rem;
